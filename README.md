@@ -26,8 +26,3 @@ A Windows tray utility built in Python that keeps a machine awake through config
 - Power BI, data modeling, and reporting design for analytics and decision support.
 - GitHub Actions, Docker, and workflow automation for delivery and repeatability.
 - LLM prototyping, retrieval workflows, and vector databases for practical AI tooling.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/rodrigoantonioli)
-- [Email](mailto:rodrigoantonioli@gmail.com)
