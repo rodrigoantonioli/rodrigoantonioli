@@ -1,28 +1,20 @@
-# Rodrigo Antonioli
+![Rodrigo Antonioli — Data, software and applied AI in the energy sector](assets/profile-header.svg)
 
-Data & analytics builder focused on automation, decision support, and practical AI.
+I build software and data products that turn complex information into useful tools for real-world decisions.
 
-I work at the intersection of analytics and implementation, with experience in the energy sector and other regulated environments. I build dashboards, internal tools, and AI-assisted workflows that make complex information easier to understand and act on.
+My work in the energy sector and regulated environments brings together data, software development, automation, and AI. I care about reliable systems, clear information, and tools that people can actually use.
 
-## About
+## Areas of work
 
-My work sits close to real operations, where clarity, reliability, and maintainability matter as much as technical depth. I am most effective when translating messy business questions into structured analysis, repeatable workflows, and useful software. I care about systems that reduce manual work, improve visibility, and help teams make better decisions.
+| Data &amp; analytics | Software &amp; automation | Applied AI |
+| :--- | :--- | :--- |
+| Data engineering, modeling, dashboards, and decision support | Applications, process automation, and software delivery | AI-assisted workflows, retrieval systems, and agents |
 
-## What I Build
+## Technologies
 
-- Analytics and decision-support assets that turn complex data into clear dashboards, metrics, and reporting workflows.
-- Automation and internal tooling that remove repetitive work, improve consistency, and make processes more reliable.
-- Practical AI experiments, especially lightweight assistants and retrieval workflows that support research and analysis.
+`Python` · `SQL` · `JavaScript` · `Power BI` · `Docker` · `GitHub Actions`
 
-## Selected Work
+## Public work & contributions
 
-### [Trayffeine](https://github.com/rodrigoantonioli/trayffeine)
-
-A Windows tray utility built in Python that keeps a machine awake through configurable strategies, persistent preferences, localization, and automated packaging workflows. It reflects the way I like to build software: scoped clearly, documented well, and shipped with operational polish.
-
-## Core Stack
-
-- Python, SQL, and JavaScript for application logic, scripting, and data work.
-- Power BI, data modeling, and reporting design for analytics and decision support.
-- GitHub Actions, Docker, and workflow automation for delivery and repeatability.
-- LLM prototyping, retrieval workflows, and vector databases for practical AI tooling.
+- [Trayffeine](https://github.com/rodrigoantonioli/trayffeine) — A small Windows utility, distributed through [Microsoft WinGet](https://github.com/microsoft/winget-pkgs/pull/390547).
+- [SHRINCS Security Review](https://github.com/shrincsnet/shrincs.review/pull/137500) — A contribution to an independent review of a proposed hash-based signature scheme for Bitcoin.
