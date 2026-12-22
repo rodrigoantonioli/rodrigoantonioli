@@ -14,7 +14,6 @@ My work in the energy sector and regulated environments brings together data, so
 
 `Python` · `SQL` · `JavaScript` · `Power BI` · `Docker` · `GitHub Actions`
 
-## Public work & contributions
+## Public work
 
 - [Trayffeine](https://github.com/rodrigoantonioli/trayffeine) — A small Windows utility, distributed through [Microsoft WinGet](https://github.com/microsoft/winget-pkgs/pull/390547).
-- [SHRINCS Security Review](https://github.com/shrincsnet/shrincs.review/pull/137500) — A contribution to an independent review of a proposed hash-based signature scheme for Bitcoin.
