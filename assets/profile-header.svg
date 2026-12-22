@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Rodrigo Antonioli</title>
+  <desc id="desc">Data, software and applied AI in the energy sector.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14283a"/>
+      <stop offset="1" stop-color="#0b1724"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2bb5a8" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#77e0d0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#6da4b2" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1200" height="280" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="280" fill="url(#field)"/>
+    <rect x="752" width="448" height="280" fill="url(#grid)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M776 226L858 226 920 163 1002 163 1082 80H1200" stroke="#6da4b2" stroke-opacity=".25" stroke-width="2"/>
+      <path d="M776 186L858 186 920 124 1002 124 1082 42H1200" stroke="#6da4b2" stroke-opacity=".25" stroke-width="2"/>
+      <path d="M776 146H858L920 84H1002L1082 2H1200" stroke="#6da4b2" stroke-opacity=".25" stroke-width="2"/>
+      <path d="M776 250H858L920 201H1002L1082 119H1200" stroke="url(#signal)" stroke-width="3"/>
+      <path d="M776 101H858L920 151H1002L1082 201H1200" stroke="url(#signal)" stroke-width="3"/>
+      <circle cx="920" cy="201" r="5.5" fill="#77e0d0"/>
+      <circle cx="1002" cy="151" r="5.5" fill="#77e0d0"/>
+      <circle cx="1082" cy="119" r="5.5" fill="#77e0d0"/>
+      <circle cx="1082" cy="201" r="5.5" fill="#77e0d0"/>
+    </g>
+    <rect x="54" y="62" width="5" height="156" rx="2.5" fill="#77e0d0"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="85" y="103" fill="#77e0d0" font-size="21" font-weight="600" letter-spacing="2">ENERGY SECTOR</text>
+      <text x="80" y="166" fill="#f3f7f9" font-size="60" font-weight="700" letter-spacing="-1.2">Rodrigo Antonioli</text>
+      <text x="85" y="215" fill="#bed1da" font-size="29" font-weight="400">Data, software &amp; applied AI</text>
+    </g>
+  </g>
+</svg>
